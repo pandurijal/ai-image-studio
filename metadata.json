@@ -1,0 +1,5 @@
+{
+  "name": "AI Image Studio",
+  "description": "Sebuah website satu halaman (landing page) untuk menghasilkan gambar menggunakan AI berdasarkan deskripsi teks.",
+  "requestFramePermissions": []
+}
